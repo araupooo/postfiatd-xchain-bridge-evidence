@@ -1,0 +1,769 @@
+{
+  "cases": [
+    {
+      "actual": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        105,
+        113,
+        116,
+        128,
+        256
+      ],
+      "case": "constants_and_types",
+      "expected": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        105,
+        113,
+        116,
+        128,
+        256
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "case": "generic_feature_gate_and_flag_masks",
+      "expected": [
+        "temDISABLED",
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "create_bridge_happy_xrp_and_iou_zero_reward",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temXCHAIN_EQUAL_DOOR_ACCOUNTS",
+        "temXCHAIN_BRIDGE_NONDOOR_OWNER"
+      ],
+      "case": "create_bridge_equal_doors_before_nondoor",
+      "expected": [
+        "temXCHAIN_EQUAL_DOOR_ACCOUNTS",
+        "temXCHAIN_BRIDGE_NONDOOR_OWNER"
+      ],
+      "pass": true
+    },
+    {
+      "actual": "temXCHAIN_BRIDGE_BAD_ISSUES",
+      "case": "create_bridge_mixed_xrp_iou_bad_issues",
+      "expected": "temXCHAIN_BRIDGE_BAD_ISSUES",
+      "pass": true
+    },
+    {
+      "actual": [
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT"
+      ],
+      "case": "create_bridge_bad_reward_amount",
+      "expected": [
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT"
+      ],
+      "case": "create_bridge_bad_min_account_create",
+      "expected": [
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temXCHAIN_BRIDGE_BAD_ISSUES",
+        "temXCHAIN_BRIDGE_BAD_ISSUES"
+      ],
+      "case": "create_bridge_issuing_door_root_or_issuer",
+      "expected": [
+        "temXCHAIN_BRIDGE_BAD_ISSUES",
+        "temXCHAIN_BRIDGE_BAD_ISSUES"
+      ],
+      "pass": true
+    },
+    {
+      "actual": "temXCHAIN_BRIDGE_BAD_ISSUES",
+      "case": "create_bridge_locking_door_is_issuer",
+      "expected": "temXCHAIN_BRIDGE_BAD_ISSUES",
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecDUPLICATE",
+        "tecDUPLICATE",
+        "tesSUCCESS"
+      ],
+      "case": "create_bridge_preclaim_duplicate_either_chain",
+      "expected": [
+        "tecDUPLICATE",
+        "tecDUPLICATE",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ISSUER",
+        "tecNO_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "case": "create_bridge_preclaim_issuer_and_clawback",
+      "expected": [
+        "tecNO_ISSUER",
+        "tecNO_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecINSUFFICIENT_RESERVE",
+        "terNO_ACCOUNT",
+        "tesSUCCESS"
+      ],
+      "case": "create_bridge_preclaim_reserve_and_no_account",
+      "expected": [
+        "tecINSUFFICIENT_RESERVE",
+        "terNO_ACCOUNT",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "case": "create_bridge_doapply_counters_and_owner",
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "modify_bridge_happy_set_and_clear",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "case": "modify_bridge_malformed_before_nondoor",
+      "expected": [
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temXCHAIN_BRIDGE_NONDOOR_OWNER",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT"
+      ],
+      "case": "modify_bridge_nondoor_reward_min",
+      "expected": [
+        "temXCHAIN_BRIDGE_NONDOOR_OWNER",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_MIN_ACCOUNT_CREATE_AMOUNT"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ENTRY",
+        "tesSUCCESS"
+      ],
+      "case": "modify_bridge_preclaim_own_chain_only",
+      "expected": [
+        "tecNO_ENTRY",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "claim_preflight_amount_and_issue",
+      "expected": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ENTRY",
+        "tecNO_DST"
+      ],
+      "case": "claim_preclaim_bridge_then_dst",
+      "expected": [
+        "tecNO_ENTRY",
+        "tecNO_DST"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecXCHAIN_BAD_TRANSFER_ISSUE",
+        "tesSUCCESS"
+      ],
+      "case": "claim_preclaim_wrong_chain_issue",
+      "expected": [
+        "tecXCHAIN_BAD_TRANSFER_ISSUE",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecXCHAIN_NO_CLAIM_ID",
+        "tecXCHAIN_BAD_CLAIM_ID"
+      ],
+      "case": "claim_preclaim_no_claim_id_and_bad_owner",
+      "expected": [
+        "tecXCHAIN_NO_CLAIM_ID",
+        "tecXCHAIN_BAD_CLAIM_ID"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecXCHAIN_CLAIM_NO_QUORUM",
+          []
+        ],
+        [
+          "tesSUCCESS",
+          [
+            "r1",
+            "r2"
+          ]
+        ]
+      ],
+      "case": "claim_quorum_weight_and_dst_policy",
+      "expected": [
+        [
+          "tecXCHAIN_CLAIM_NO_QUORUM",
+          []
+        ],
+        [
+          "tesSUCCESS",
+          [
+            "r1",
+            "r2"
+          ]
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_ISSUER",
+        "tesSUCCESS"
+      ],
+      "case": "commit_preflight_amount_then_issuer",
+      "expected": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_ISSUER",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_SELF_COMMIT",
+        "tecXCHAIN_BAD_TRANSFER_ISSUE",
+        "tesSUCCESS",
+        10,
+        0,
+        0
+      ],
+      "case": "commit_preclaim_and_consequences",
+      "expected": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_SELF_COMMIT",
+        "tecXCHAIN_BAD_TRANSFER_ISSUE",
+        "tesSUCCESS",
+        10,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "tesSUCCESS"
+      ],
+      "case": "create_claim_id_preflight_reward",
+      "expected": [
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "temXCHAIN_BRIDGE_BAD_REWARD_AMOUNT",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_REWARD_MISMATCH",
+        "terNO_ACCOUNT",
+        "tecINSUFFICIENT_RESERVE",
+        "tesSUCCESS"
+      ],
+      "case": "create_claim_id_preclaim_order",
+      "expected": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_REWARD_MISMATCH",
+        "terNO_ACCOUNT",
+        "tecINSUFFICIENT_RESERVE",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          1,
+          "tesSUCCESS"
+        ],
+        [
+          null,
+          "tecINTERNAL"
+        ]
+      ],
+      "case": "create_claim_id_counter_increment_overflow",
+      "expected": [
+        [
+          1,
+          "tesSUCCESS"
+        ],
+        [
+          null,
+          "tecINTERNAL"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "temXCHAIN_BAD_PROOF",
+        "temXCHAIN_BAD_PROOF",
+        "temXCHAIN_BAD_PROOF",
+        "temXCHAIN_BAD_PROOF",
+        "tesSUCCESS"
+      ],
+      "case": "attestation_preflight_branch_order",
+      "expected": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "temXCHAIN_BAD_PROOF",
+        "temXCHAIN_BAD_PROOF",
+        "temXCHAIN_BAD_PROOF",
+        "temXCHAIN_BAD_PROOF",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_NO_SIGNERS_LIST",
+        "tecNO_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "case": "attestation_preclaim_bridge_signers_key",
+      "expected": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_NO_SIGNERS_LIST",
+        "tecNO_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_PERMISSION",
+        "tecXCHAIN_BAD_PUBLIC_KEY_ACCOUNT_PAIR",
+        "tecXCHAIN_BAD_PUBLIC_KEY_ACCOUNT_PAIR",
+        "tecXCHAIN_BAD_PUBLIC_KEY_ACCOUNT_PAIR",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "attestation_public_key_matrix",
+      "expected": [
+        "tecNO_PERMISSION",
+        "tecXCHAIN_BAD_PUBLIC_KEY_ACCOUNT_PAIR",
+        "tecXCHAIN_BAD_PUBLIC_KEY_ACCOUNT_PAIR",
+        "tecXCHAIN_BAD_PUBLIC_KEY_ACCOUNT_PAIR",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecXCHAIN_NO_CLAIM_ID",
+        "tecXCHAIN_PROOF_UNKNOWN_KEY",
+        "tecXCHAIN_SENDING_ACCOUNT_MISMATCH",
+        "tecXCHAIN_WRONG_CHAIN",
+        "tesSUCCESS"
+      ],
+      "case": "claim_attestations_apply_gate_order",
+      "expected": [
+        "tecXCHAIN_NO_CLAIM_ID",
+        "tecXCHAIN_PROOF_UNKNOWN_KEY",
+        "tecXCHAIN_SENDING_ACCOUNT_MISMATCH",
+        "tecXCHAIN_WRONG_CHAIN",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecXCHAIN_ACCOUNT_CREATE_PAST",
+        "tecXCHAIN_ACCOUNT_CREATE_TOO_MANY",
+        "tecXCHAIN_WRONG_CHAIN",
+        "tesSUCCESS"
+      ],
+      "case": "create_account_attestations_window_128",
+      "expected": [
+        "tecXCHAIN_ACCOUNT_CREATE_PAST",
+        "tecXCHAIN_ACCOUNT_CREATE_TOO_MANY",
+        "tecXCHAIN_WRONG_CHAIN",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecXCHAIN_PROOF_UNKNOWN_KEY",
+        "tesSUCCESS"
+      ],
+      "case": "create_account_attestations_reserve_before_key",
+      "expected": [
+        "tecINSUFFICIENT_RESERVE",
+        "tecXCHAIN_PROOF_UNKNOWN_KEY",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS"
+      ],
+      "case": "account_create_commit_preflight",
+      "expected": [
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "temBAD_AMOUNT",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_REWARD_MISMATCH",
+        "tecXCHAIN_CREATE_ACCOUNT_DISABLED",
+        "tecXCHAIN_INSUFF_CREATE_AMOUNT",
+        "tecXCHAIN_SELF_COMMIT",
+        "tesSUCCESS"
+      ],
+      "case": "account_create_commit_preclaim_order",
+      "expected": [
+        "tecNO_ENTRY",
+        "tecXCHAIN_REWARD_MISMATCH",
+        "tecXCHAIN_CREATE_ACCOUNT_DISABLED",
+        "tecXCHAIN_INSUFF_CREATE_AMOUNT",
+        "tecXCHAIN_SELF_COMMIT",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tecDST_TAG_NEEDED",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tecNO_DST",
+        "tecUNFUNDED_PAYMENT",
+        "tecNO_DST_INSUF_XRP",
+        "tesSUCCESS"
+      ],
+      "case": "transfer_helper_negative_cases",
+      "expected": [
+        "tesSUCCESS",
+        "tecDST_TAG_NEEDED",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tecNO_DST",
+        "tecUNFUNDED_PAYMENT",
+        "tecNO_DST_INSUF_XRP",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        3,
+        9,
+        4,
+        -1,
+        "keepClaim",
+        "removeClaim"
+      ],
+      "case": "finalize_reward_split_and_claim_removal",
+      "expected": [
+        3,
+        9,
+        4,
+        -1,
+        "keepClaim",
+        "removeClaim"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "match",
+        "matchExceptDst",
+        "nonDstMismatch",
+        "matchExceptDst",
+        "nonDstMismatch"
+      ],
+      "case": "attestation_match_semantics",
+      "expected": [
+        "match",
+        "matchExceptDst",
+        "nonDstMismatch",
+        "matchExceptDst",
+        "nonDstMismatch"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "r1",
+          "r2"
+        ],
+        true,
+        [
+          "w1",
+          "w2"
+        ]
+      ],
+      "case": "on_new_attestations_replace_skip_quorum",
+      "expected": [
+        [
+          "r1",
+          "r2"
+        ],
+        true,
+        [
+          "w1",
+          "w2"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecINTERNAL",
+        "tecXCHAIN_NO_SIGNERS_LIST",
+        "tecINTERNAL",
+        "tesSUCCESS"
+      ],
+      "case": "get_signers_list_and_quorum_errors",
+      "expected": [
+        "tecINTERNAL",
+        "tecXCHAIN_NO_SIGNERS_LIST",
+        "tecINTERNAL",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        -299,
+        -298,
+        -294,
+        -276,
+        -273,
+        -260,
+        -259,
+        -258,
+        -257,
+        -256,
+        -255,
+        -195,
+        -96,
+        0,
+        104,
+        121,
+        124,
+        125,
+        133,
+        139,
+        140,
+        141,
+        143,
+        144,
+        149,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186
+      ],
+      "case": "exact_result_codes",
+      "expected": [
+        -299,
+        -298,
+        -294,
+        -276,
+        -273,
+        -260,
+        -259,
+        -258,
+        -257,
+        -256,
+        -255,
+        -195,
+        -96,
+        0,
+        104,
+        121,
+        124,
+        125,
+        133,
+        139,
+        140,
+        141,
+        143,
+        144,
+        149,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186
+      ],
+      "pass": true
+    },
+    {
+      "actual": "0189d8b7561324b0be4ee9105f6c4f163de1151c7e90cb6ccf9bc35cfa8938dc",
+      "case": "constants_canonical_sha256_full",
+      "expected": "0189d8b7561324b0be4ee9105f6c4f163de1151c7e90cb6ccf9bc35cfa8938dc",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "0189d8b7561324b0be4ee9105f6c4f163de1151c7e90cb6ccf9bc35cfa8938dc",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
