@@ -1,0 +1,9 @@
+$ git clone pack8 clone8
+$ cd clone8 && git rev-parse HEAD
+e4328c5ff1ca76e33f573255a422cd6c92ed2ff7
+$ python3 evidence/2026-12-24-xchain/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 42/42 cases passed
+overall_pass: True cases: 42 passed: 42
+digest: 0189d8b7561324b0be4ee9105f6c4f163de1151c7e90cb6ccf9bc35cfa8938dc
+CLEAN CLONE PASS
